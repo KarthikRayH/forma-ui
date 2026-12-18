@@ -379,3 +379,206 @@ h1.fu-heading {
 .fu-section [data-state="open"] svg {
   transform: rotate(180deg);
 }
+
+.fu-input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  border-radius: var(--fu-radius);
+  border: 1px solid var(--fu-outline);
+  background: var(--fu-surface);
+  font: inherit;
+  font-size: var(--fu-sm);
+  padding: 10px 12px;
+  transition: border-color var(--fu-speed);
+}
+.fu-input::placeholder {
+  color: var(--fu-muted);
+}
+.fu-input:focus {
+  border-color: var(--fu-primary);
+}
+.fu-input[aria-invalid="true"] {
+  border-color: var(--fu-danger);
+}
+textarea.fu-input {
+  min-height: 88px;
+  resize: vertical;
+}
+.fu-color {
+  padding: 4px;
+}
+.fu-check {
+  accent-color: var(--fu-primary);
+  width: 20px;
+  height: 20px;
+  margin: 0;
+}
+.fu-choice {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  min-height: 44px;
+  font-size: var(--fu-sm);
+}
+.fu-password {
+  position: relative;
+}
+.fu-password input {
+  padding-inline-end: 46px;
+}
+.fu-password button {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-end: 0;
+}
+.fu-otp,
+.fu-dates,
+.fu-tags,
+.fu-rating {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.fu-otp input {
+  padding-inline: 0;
+  text-align: center;
+  max-width: 3em;
+}
+.fu-dates,
+.fu-tags {
+  flex-wrap: wrap;
+}
+.fu-dates input {
+  flex: 1 1 9rem;
+}
+.fu-tags input {
+  flex: 1 1 7rem;
+}
+.fu-field {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+.fu-switch {
+  border: 0;
+  padding: 3px;
+  border-radius: 99px;
+  background: var(--fu-outline);
+  width: 44px;
+  height: 26px;
+  flex: none;
+  position: relative;
+  transition: background var(--fu-speed);
+}
+.fu-switch::before {
+  content: "";
+  position: absolute;
+  inset: -9px 0;
+}
+.fu-switch span {
+  display: block;
+  background: var(--fu-surface);
+  box-shadow: var(--fu-shadow);
+  width: 20px;
+  height: 20px;
+  border-radius: 100%;
+  transition: transform var(--fu-speed) var(--fu-ease);
+}
+.fu-switch[data-state="checked"] {
+  background: var(--fu-primary);
+}
+.fu-switch[data-state="checked"] span {
+  transform: translateX(18px);
+}
+.fu-switch:dir(rtl)[data-state="checked"] span {
+  transform: translateX(-18px);
+}
+.fu-rating {
+  gap: 0;
+  color: var(--fu-warning);
+}
+.fu-rating button {
+  background: none;
+  padding: 0;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  display: grid;
+  place-items: center;
+}
+.fu-upload {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  padding: 24px;
+  gap: 8px;
+  min-height: 120px;
+  border: 1px dashed var(--fu-outline);
+  border-radius: var(--fu-card-radius);
+  font-size: var(--fu-sm);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.fu-upload input {
+  cursor: pointer;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+}
+.fu-upload:focus-within {
+  outline: 3px solid var(--fu-ring);
+}
+.fu-slider {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  height: 44px;
+  touch-action: none;
+  user-select: none;
+}
+.fu-track {
+  position: relative;
+  background: var(--fu-border);
+  height: 6px;
+  border-radius: 99px;
+  flex: 1;
+}
+.fu-track span {
+  position: absolute;
+  height: 100%;
+  background: var(--fu-primary);
+  border-radius: inherit;
+}
+.fu-slider [role="slider"] {
+  display: block;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--fu-primary);
+  border-radius: 50%;
+  background: var(--fu-surface);
+  box-shadow: var(--fu-shadow);
+}
+.fu-slider[data-orientation="vertical"] {
+  flex-direction: column;
+  width: 44px;
+  height: 10rem;
+}
+.fu-slider[data-orientation="vertical"] .fu-track {
+  width: 6px;
+}
+.fu-slider[data-orientation="vertical"] .fu-track span {
+  width: 100%;
+  height: auto;
+}
+@media (max-width: 640px) {
+  .fu-input {
+    font-size: 16px;
+  }
+}

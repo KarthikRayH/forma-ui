@@ -49,31 +49,31 @@
 
 ## Forms
 
-- [ ] Input
-- [ ] Textarea
-- [ ] NumberInput
-- [ ] PasswordInput
-- [ ] SearchInput
-- [ ] OTPInput
-- [ ] Select
-- [ ] Combobox
-- [ ] MultiSelect
-- [ ] Checkbox
-- [ ] CheckboxGroup
-- [ ] Radio
-- [ ] RadioGroup
-- [ ] Switch
-- [ ] Slider
-- [ ] RangeSlider
-- [ ] DatePicker
-- [ ] DateRangePicker
-- [ ] TimePicker
-- [ ] ColorPicker
-- [ ] FileUpload
-- [ ] TagInput
-- [ ] Rating
-- [ ] Form
-- [ ] FormField
+- [x] Input
+- [x] Textarea
+- [x] NumberInput
+- [x] PasswordInput
+- [x] SearchInput
+- [x] OTPInput
+- [x] Select
+- [x] Combobox
+- [x] MultiSelect
+- [x] Checkbox
+- [x] CheckboxGroup
+- [x] Radio
+- [x] RadioGroup
+- [x] Switch
+- [x] Slider
+- [x] RangeSlider
+- [x] DatePicker
+- [x] DateRangePicker
+- [x] TimePicker
+- [x] ColorPicker
+- [x] FileUpload
+- [x] TagInput
+- [x] Rating
+- [x] Form
+- [x] FormField
 - [x] Label
 - [x] HelperText
 - [x] ErrorMessage
