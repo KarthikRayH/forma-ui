@@ -1,1 +1,14 @@
-[data-fu=pro]{--fu-primary:#4f46e5;--fu-accent:#b24106;--fu-font:'Roboto Variable',Roboto,Arial,sans-serif;--fu-radius:4px;--fu-card-radius:6px;--fu-secondary:#eef2ff;--fu-border:#c7d2fe;--fu-text:#29256e;--fu-muted:#475569;--fu-speed:220ms;--fu-shadow:none;--fu-gap:8px}
+[data-fu="pro"] {
+  --fu-primary: #4f46e5;
+  --fu-accent: #b24106;
+  --fu-font: "Roboto Variable", Roboto, Arial, sans-serif;
+  --fu-radius: 4px;
+  --fu-card-radius: 6px;
+  --fu-secondary: #eef2ff;
+  --fu-border: #c7d2fe;
+  --fu-text: #29256e;
+  --fu-muted: #475569;
+  --fu-speed: 220ms;
+  --fu-shadow: none;
+  --fu-gap: 8px;
+}

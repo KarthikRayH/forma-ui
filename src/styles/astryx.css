@@ -1,1 +1,12 @@
-[data-fu=astryx]{--fu-font:'Figtree Variable',Figtree,system-ui,sans-serif;--fu-primary:#242424;--fu-accent:#1864cf;--fu-radius:22px;--fu-card-radius:20px;--fu-weight:650;--fu-gap:16px;--fu-secondary:#f2f2f2;--fu-shadow:none;--fu-border:#dedede}
+[data-fu="astryx"] {
+  --fu-font: "Figtree Variable", Figtree, system-ui, sans-serif;
+  --fu-primary: #242424;
+  --fu-accent: #1864cf;
+  --fu-radius: 22px;
+  --fu-card-radius: 20px;
+  --fu-weight: 650;
+  --fu-gap: 16px;
+  --fu-secondary: #f2f2f2;
+  --fu-shadow: none;
+  --fu-border: #dedede;
+}

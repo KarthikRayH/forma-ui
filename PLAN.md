@@ -4,48 +4,48 @@
 
 ## Layout
 
-- [ ] Box
-- [ ] Container
-- [ ] Stack
-- [ ] HStack
-- [ ] VStack
-- [ ] Grid
-- [ ] Flex
-- [ ] Divider
-- [ ] Spacer
-- [ ] AspectRatio
-- [ ] Card
-- [ ] Sidebar
-- [ ] Header
-- [ ] Footer
-- [ ] PageShell
-- [ ] ScrollArea
-- [ ] Collapsible
-- [ ] Accordion
+- [x] Box
+- [x] Container
+- [x] Stack
+- [x] HStack
+- [x] VStack
+- [x] Grid
+- [x] Flex
+- [x] Divider
+- [x] Spacer
+- [x] AspectRatio
+- [x] Card
+- [x] Sidebar
+- [x] Header
+- [x] Footer
+- [x] PageShell
+- [x] ScrollArea
+- [x] Collapsible
+- [x] Accordion
 - [ ] SplitPane
 
 ## Typography
 
-- [ ] Heading
-- [ ] Text
-- [ ] Link
-- [ ] Code
-- [ ] CodeBlock
-- [ ] Blockquote
-- [ ] List
-- [ ] Kbd
-- [ ] Prose
+- [x] Heading
+- [x] Text
+- [x] Link
+- [x] Code
+- [x] CodeBlock
+- [x] Blockquote
+- [x] List
+- [x] Kbd
+- [x] Prose
 
 ## Actions
 
-- [ ] Button
-- [ ] ButtonGroup
-- [ ] IconButton
-- [ ] ToggleButton
-- [ ] ToggleGroup
+- [x] Button
+- [x] ButtonGroup
+- [x] IconButton
+- [x] ToggleButton
+- [x] ToggleGroup
 - [ ] SplitButton
-- [ ] FAB
-- [ ] CopyButton
+- [x] FAB
+- [x] CopyButton
 
 ## Forms
 
@@ -74,23 +74,23 @@
 - [ ] Rating
 - [ ] Form
 - [ ] FormField
-- [ ] Label
-- [ ] HelperText
-- [ ] ErrorMessage
-- [ ] Fieldset
+- [x] Label
+- [x] HelperText
+- [x] ErrorMessage
+- [x] Fieldset
 
 ## Feedback
 
 - [ ] Alert
 - [ ] Toast
 - [ ] Banner
-- [ ] Spinner
+- [x] Spinner
 - [ ] Progress
 - [ ] CircularProgress
-- [ ] Skeleton
-- [ ] Badge
+- [x] Skeleton
+- [x] Badge
 - [ ] Indicator
-- [ ] EmptyState
+- [x] EmptyState
 - [ ] Result
 
 ## Overlays
@@ -108,10 +108,10 @@
 
 ## Data display
 
-- [ ] Avatar
-- [ ] AvatarGroup
-- [ ] Icon
-- [ ] Tag
+- [x] Avatar
+- [x] AvatarGroup
+- [x] Icon
+- [x] Tag
 - [ ] Table
 - [ ] DataGrid
 - [ ] VirtualList
@@ -127,8 +127,8 @@
 
 ## Navigation
 
-- [ ] Navbar
-- [ ] SidebarNav
+- [x] Navbar
+- [x] SidebarNav
 - [ ] Menu
 - [ ] Menubar
 - [ ] NavigationMenu
@@ -136,12 +136,12 @@
 - [ ] Breadcrumbs
 - [ ] Pagination
 - [ ] Stepper
-- [ ] SkipLink
-- [ ] BottomNav
+- [x] SkipLink
+- [x] BottomNav
 
 ## Utilities
 
-- [ ] VisuallyHidden
+- [x] VisuallyHidden
 - [ ] Portal
 - [ ] FocusTrap
 - [ ] Transition

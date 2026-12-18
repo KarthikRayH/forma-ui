@@ -1,1 +1,11 @@
-[data-fu="21st"]{--fu-primary:#0963d8;--fu-accent:#007381;--fu-radius:9px;--fu-card-radius:13px;--fu-gloss:#ffffff24;--fu-weight:600;--fu-track:-.02em;--fu-shadow:inset 0 0 0 1px #ffffff24,0 2px 2px #12396f21,0 5px 12px #12396f10}
+[data-fu="21st"] {
+  --fu-primary: #0963d8;
+  --fu-accent: #007381;
+  --fu-radius: 9px;
+  --fu-card-radius: 13px;
+  --fu-gloss: #ffffff24;
+  --fu-weight: 600;
+  --fu-track: -0.02em;
+  --fu-shadow:
+    inset 0 0 0 1px #ffffff24, 0 2px 2px #12396f21, 0 5px 12px #12396f10;
+}
