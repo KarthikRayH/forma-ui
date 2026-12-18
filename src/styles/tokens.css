@@ -1,0 +1,10 @@
+:root,.fu-root{
+ --fu-font: 'Inter Variable',Inter,system-ui,sans-serif;
+ --fu-xs:.75rem;--fu-sm:.875rem;--fu-md:1rem;--fu-lg:1.25rem;--fu-xl:1.75rem;--fu-2xl:2.25rem;
+ --fu-unit:4px;--fu-gap:calc(3 * var(--fu-unit));--fu-radius:10px;--fu-card-radius:16px;
+ --fu-shadow:0 2px 5px #10111e0b,0 1px 2px #10111e09;--fu-pop-shadow:0 12px 40px #10111e23,0 2px 6px #10111e0e;
+ --fu-pop:50;--fu-overlay:100;--fu-toast:200;--fu-speed:180ms;--fu-ease:cubic-bezier(.2,.8,.25,1);
+ --fu-surface:#fff;--fu-secondary:#f3f4f7;--fu-text:#17181f;--fu-muted:#5f6370;--fu-border:#e3e4ea;--fu-outline:#818595;
+ --fu-primary:#6345ed;--fu-on-primary:white;--fu-accent:#913cc6;--fu-success:#06734e;--fu-danger:#bf2640;--fu-warning:#965000;--fu-info:#165fbe;
+ --fu-scrim:#10112466;--fu-gloss:transparent;--fu-ring:var(--fu-primary);--fu-weight:550;--fu-track:normal;
+}

@@ -1,0 +1,9 @@
+node_modules/
+.local/
+dist/
+site/
+coverage/
+storybook-static/
+*.tgz
+*.log
+.DS_Store
