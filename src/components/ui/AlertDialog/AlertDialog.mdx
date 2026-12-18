@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './AlertDialog.stories'
+
+<Meta of={Stories} />
+
+# AlertDialog
+
+Confirm an action with initial focus on Cancel.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { AlertDialog, Button } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <AlertDialog\n      title=\"Publish changes?\"\n      description=\"Everyone on your team will see this update.\"\n      trigger={<Button>Publish</Button>}\n    />\n  );\n}\n"} />
+
+- **Do** — Choose a focusable trigger with a clear name.
+- **Don’t** — Put essential information only behind hover.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Carousel.stories'
+
+<Meta of={Stories} />
+
+# Carousel
+
+Move through content manually with accessible previous and next buttons.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Carousel, Card } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Carousel aria-label=\"Projects\">\n      <Card>Mobile app</Card>\n      <Card>Website</Card>\n    </Carousel>\n  );\n}\n"} />
+
+- **Do** — Provide meaningful labels and a useful empty state.
+- **Don’t** — Convey values through color alone.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

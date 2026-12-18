@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './BottomNav.stories'
+
+<Meta of={Stories} />
+
+# BottomNav
+
+Render bottom nav content with inherited theme tokens.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { BottomNav, Link } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <BottomNav>\n      <Link href=\"#components\">Home</Link>\n      <Link href=\"#saved\">Saved</Link>\n    </BottomNav>\n  );\n}\n"} />
+
+- **Do** — Indicate the current destination in text or with ARIA.
+- **Don’t** — Require a pointer to reach any destination.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

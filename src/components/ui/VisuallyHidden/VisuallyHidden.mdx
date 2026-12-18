@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './VisuallyHidden.stories'
+
+<Meta of={Stories} />
+
+# VisuallyHidden
+
+Include descriptive text for assistive technology.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Button, VisuallyHidden } from \"@forma-kit/ui\";\nimport { Download } from \"lucide-react\";\n\nexport default function Example() {\n  return (\n    <Button>\n      <Download size={18} />\n      <VisuallyHidden>Download report</VisuallyHidden>\n    </Button>\n  );\n}\n"} />
+
+- **Do** — Check focus and keyboard behavior in the surrounding interface.
+- **Don’t** — Assume motion or drag gestures are always available.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

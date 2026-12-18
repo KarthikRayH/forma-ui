@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Lightbox.stories'
+
+<Meta of={Stories} />
+
+# Lightbox
+
+Enlarge a single image in an accessible modal.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Lightbox, Button } from \"@forma-kit/ui\";\n\nimport studio from \"./studio.webp\";\nexport default function Example() {\n  return (\n    <Lightbox\n      src={studio}\n      alt=\"Studio headphones\"\n      trigger={<Button variant=\"outline\">Open photo</Button>}\n    />\n  );\n}\n"} />
+
+- **Do** — Choose a focusable trigger with a clear name.
+- **Don’t** — Put essential information only behind hover.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

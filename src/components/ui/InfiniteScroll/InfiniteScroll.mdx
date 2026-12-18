@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './InfiniteScroll.stories'
+
+<Meta of={Stories} />
+
+# InfiniteScroll
+
+Load additional results when the sentinel appears or the user requests more.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { ScrollArea, InfiniteScroll, Text } from \"@forma-kit/ui\";\n\nimport { useState } from \"react\";\nexport default function Example() {\n  const [count, setCount] = useState(10);\n\n  return (\n    <ScrollArea style={{ height: 142 }}>\n      <InfiniteScroll\n        hasMore={count < 50}\n        loadMore={() => setCount((n) => n + 5)}\n      >\n        {Array.from({ length: count }, (_, i) => (\n          <Text key={i}>Item {i + 1}</Text>\n        ))}\n      </InfiniteScroll>\n    </ScrollArea>\n  );\n}\n"} />
+
+- **Do** — Check focus and keyboard behavior in the surrounding interface.
+- **Don’t** — Assume motion or drag gestures are always available.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

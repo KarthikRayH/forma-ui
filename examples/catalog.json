@@ -1,0 +1,740 @@
+[
+  {
+    "name": "Box",
+    "group": "Layout",
+    "title": "Box",
+    "description": "Render box content with inherited theme tokens."
+  },
+  {
+    "name": "Container",
+    "group": "Layout",
+    "title": "Container",
+    "description": "Render container content with inherited theme tokens."
+  },
+  {
+    "name": "Stack",
+    "group": "Layout",
+    "title": "Stack",
+    "description": "Render stack content with inherited theme tokens."
+  },
+  {
+    "name": "HStack",
+    "group": "Layout",
+    "title": "Horizontal Stack",
+    "description": "Render hstack content with inherited theme tokens."
+  },
+  {
+    "name": "VStack",
+    "group": "Layout",
+    "title": "Vertical Stack",
+    "description": "Render vstack content with inherited theme tokens."
+  },
+  {
+    "name": "Grid",
+    "group": "Layout",
+    "title": "Grid",
+    "description": "Render grid content with inherited theme tokens."
+  },
+  {
+    "name": "Flex",
+    "group": "Layout",
+    "title": "Flex",
+    "description": "Render flex content with inherited theme tokens."
+  },
+  {
+    "name": "Divider",
+    "group": "Layout",
+    "title": "Divider",
+    "description": "Separate related sections horizontally or vertically."
+  },
+  {
+    "name": "Spacer",
+    "group": "Layout",
+    "title": "Spacer",
+    "description": "Render spacer content with inherited theme tokens."
+  },
+  {
+    "name": "AspectRatio",
+    "group": "Layout",
+    "title": "Aspect Ratio",
+    "description": "Reserve space for media before it loads."
+  },
+  {
+    "name": "Card",
+    "group": "Layout",
+    "title": "Card",
+    "description": "Render card content with inherited theme tokens."
+  },
+  {
+    "name": "Sidebar",
+    "group": "Layout",
+    "title": "Sidebar",
+    "description": "Render sidebar content with inherited theme tokens."
+  },
+  {
+    "name": "Header",
+    "group": "Layout",
+    "title": "Header",
+    "description": "Render header content with inherited theme tokens."
+  },
+  {
+    "name": "Footer",
+    "group": "Layout",
+    "title": "Footer",
+    "description": "Render footer content with inherited theme tokens."
+  },
+  {
+    "name": "PageShell",
+    "group": "Layout",
+    "title": "Page Shell",
+    "description": "Render page shell content with inherited theme tokens."
+  },
+  {
+    "name": "ScrollArea",
+    "group": "Layout",
+    "title": "Scroll Area",
+    "description": "Scroll overflow within a constrained viewport."
+  },
+  {
+    "name": "Collapsible",
+    "group": "Layout",
+    "title": "Collapsible",
+    "description": "Reveal supplementary content on demand."
+  },
+  {
+    "name": "Accordion",
+    "group": "Layout",
+    "title": "Accordion",
+    "description": "Organize sections that expand with keyboard or pointer input."
+  },
+  {
+    "name": "SplitPane",
+    "group": "Layout",
+    "title": "Split Pane",
+    "description": "Divide content into two resizable regions."
+  },
+  {
+    "name": "Heading",
+    "group": "Typography",
+    "title": "Heading",
+    "description": "Render heading content with inherited theme tokens."
+  },
+  {
+    "name": "Text",
+    "group": "Typography",
+    "title": "Text",
+    "description": "Render text content with inherited theme tokens."
+  },
+  {
+    "name": "Link",
+    "group": "Typography",
+    "title": "Link",
+    "description": "Render link content with inherited theme tokens."
+  },
+  {
+    "name": "Code",
+    "group": "Typography",
+    "title": "Code",
+    "description": "Render code content with inherited theme tokens."
+  },
+  {
+    "name": "CodeBlock",
+    "group": "Typography",
+    "title": "Code Block",
+    "description": "Render code block content with inherited theme tokens."
+  },
+  {
+    "name": "Blockquote",
+    "group": "Typography",
+    "title": "Blockquote",
+    "description": "Render blockquote content with inherited theme tokens."
+  },
+  {
+    "name": "List",
+    "group": "Typography",
+    "title": "List",
+    "description": "Render list content with inherited theme tokens."
+  },
+  {
+    "name": "Kbd",
+    "group": "Typography",
+    "title": "Keyboard Key",
+    "description": "Render kbd content with inherited theme tokens."
+  },
+  {
+    "name": "Prose",
+    "group": "Typography",
+    "title": "Prose",
+    "description": "Render prose content with inherited theme tokens."
+  },
+  {
+    "name": "Button",
+    "group": "Actions",
+    "title": "Button",
+    "description": "Trigger an action. Use loading to block duplicate requests."
+  },
+  {
+    "name": "ButtonGroup",
+    "group": "Actions",
+    "title": "Button Group",
+    "description": "Render button group content with inherited theme tokens."
+  },
+  {
+    "name": "IconButton",
+    "group": "Actions",
+    "title": "Icon Button",
+    "description": "Use a short action name for an icon-only button."
+  },
+  {
+    "name": "ToggleButton",
+    "group": "Actions",
+    "title": "Toggle Button",
+    "description": "Toggle one pressed state."
+  },
+  {
+    "name": "ToggleGroup",
+    "group": "Actions",
+    "title": "Toggle Group",
+    "description": "Choose one or several options using roving focus."
+  },
+  {
+    "name": "SplitButton",
+    "group": "Actions",
+    "title": "Split Button",
+    "description": "Pair the default action with a menu of alternatives."
+  },
+  {
+    "name": "FAB",
+    "group": "Actions",
+    "title": "Floating Action Button",
+    "description": "Float a primary action over content."
+  },
+  {
+    "name": "CopyButton",
+    "group": "Actions",
+    "title": "Copy Button",
+    "description": "Copy text and announce success or failure."
+  },
+  {
+    "name": "Input",
+    "group": "Forms",
+    "title": "Input",
+    "description": "Collect text input with native form and keyboard support."
+  },
+  {
+    "name": "Textarea",
+    "group": "Forms",
+    "title": "Textarea",
+    "description": "Collect textarea input with native form and keyboard support."
+  },
+  {
+    "name": "NumberInput",
+    "group": "Forms",
+    "title": "Number Input",
+    "description": "Collect number input with native form and keyboard support."
+  },
+  {
+    "name": "PasswordInput",
+    "group": "Forms",
+    "title": "Password Input",
+    "description": "Reveal a password without changing its value."
+  },
+  {
+    "name": "SearchInput",
+    "group": "Forms",
+    "title": "Search Input",
+    "description": "Collect search input with native form and keyboard support."
+  },
+  {
+    "name": "OTPInput",
+    "group": "Forms",
+    "title": "OTP Input",
+    "description": "Enter a one-time code with paste support."
+  },
+  {
+    "name": "Select",
+    "group": "Forms",
+    "title": "Select",
+    "description": "Collect select input with native form and keyboard support."
+  },
+  {
+    "name": "Combobox",
+    "group": "Forms",
+    "title": "Combobox",
+    "description": "Suggest matching entries and allow free text."
+  },
+  {
+    "name": "MultiSelect",
+    "group": "Forms",
+    "title": "Multi Select",
+    "description": "Select multiple values in a native list box."
+  },
+  {
+    "name": "Checkbox",
+    "group": "Forms",
+    "title": "Checkbox",
+    "description": "Collect checkbox input with native form and keyboard support."
+  },
+  {
+    "name": "CheckboxGroup",
+    "group": "Forms",
+    "title": "Checkbox Group",
+    "description": "Select any number of options from a labeled set."
+  },
+  {
+    "name": "Radio",
+    "group": "Forms",
+    "title": "Radio",
+    "description": "Collect radio input with native form and keyboard support."
+  },
+  {
+    "name": "RadioGroup",
+    "group": "Forms",
+    "title": "Radio Group",
+    "description": "Select a single option from a labeled set."
+  },
+  {
+    "name": "Switch",
+    "group": "Forms",
+    "title": "Switch",
+    "description": "Turn a binary setting on or off."
+  },
+  {
+    "name": "Slider",
+    "group": "Forms",
+    "title": "Slider",
+    "description": "Adjust a value using arrow keys or touch."
+  },
+  {
+    "name": "RangeSlider",
+    "group": "Forms",
+    "title": "Range Slider",
+    "description": "Adjust two bounds using arrow keys or touch."
+  },
+  {
+    "name": "DatePicker",
+    "group": "Forms",
+    "title": "Date Picker",
+    "description": "Collect date input with native form and keyboard support."
+  },
+  {
+    "name": "DateRangePicker",
+    "group": "Forms",
+    "title": "Date Range Picker",
+    "description": "Choose a start and an end with linked date constraints."
+  },
+  {
+    "name": "TimePicker",
+    "group": "Forms",
+    "title": "Time Picker",
+    "description": "Collect time input with native form and keyboard support."
+  },
+  {
+    "name": "ColorPicker",
+    "group": "Forms",
+    "title": "Color Picker",
+    "description": "Collect color input with native form and keyboard support."
+  },
+  {
+    "name": "FileUpload",
+    "group": "Forms",
+    "title": "File Upload",
+    "description": "Drop or select files using the browser file picker."
+  },
+  {
+    "name": "TagInput",
+    "group": "Forms",
+    "title": "Tag Input",
+    "description": "Add unique tags with Enter or comma and remove them individually."
+  },
+  {
+    "name": "Rating",
+    "group": "Forms",
+    "title": "Rating",
+    "description": "Rate using a keyboard-accessible radio group."
+  },
+  {
+    "name": "Form",
+    "group": "Forms",
+    "title": "Form",
+    "description": "Provide form context for registered fields and schema validation."
+  },
+  {
+    "name": "FormField",
+    "group": "Forms",
+    "title": "Form Field",
+    "description": "Connect a label, instructions and errors to one input."
+  },
+  {
+    "name": "Label",
+    "group": "Forms",
+    "title": "Label",
+    "description": "Render label content with inherited theme tokens."
+  },
+  {
+    "name": "HelperText",
+    "group": "Forms",
+    "title": "Helper Text",
+    "description": "Render helper text content with inherited theme tokens."
+  },
+  {
+    "name": "ErrorMessage",
+    "group": "Forms",
+    "title": "Error Message",
+    "description": "Render error message content with inherited theme tokens."
+  },
+  {
+    "name": "Fieldset",
+    "group": "Forms",
+    "title": "Fieldset",
+    "description": "Render fieldset content with inherited theme tokens."
+  },
+  {
+    "name": "Alert",
+    "group": "Feedback",
+    "title": "Alert",
+    "description": "Announce time-sensitive information with a visible status icon."
+  },
+  {
+    "name": "Toast",
+    "group": "Feedback",
+    "title": "Toast",
+    "description": "Show queued notifications with swipe and keyboard dismissal."
+  },
+  {
+    "name": "Banner",
+    "group": "Feedback",
+    "title": "Banner",
+    "description": "Present a dismissible announcement."
+  },
+  {
+    "name": "Spinner",
+    "group": "Feedback",
+    "title": "Spinner",
+    "description": "Indicate work in progress with an accessible label."
+  },
+  {
+    "name": "Progress",
+    "group": "Feedback",
+    "title": "Progress",
+    "description": "Show determinate or indeterminate progress."
+  },
+  {
+    "name": "CircularProgress",
+    "group": "Feedback",
+    "title": "Circular Progress",
+    "description": "Display progress in a compact ring."
+  },
+  {
+    "name": "Skeleton",
+    "group": "Feedback",
+    "title": "Skeleton",
+    "description": "Represent loading content while preserving its space."
+  },
+  {
+    "name": "Badge",
+    "group": "Feedback",
+    "title": "Badge",
+    "description": "Label a category or state using text and an optional indicator."
+  },
+  {
+    "name": "Indicator",
+    "group": "Feedback",
+    "title": "Indicator",
+    "description": "Attach a count or status label to a control."
+  },
+  {
+    "name": "EmptyState",
+    "group": "Feedback",
+    "title": "Empty State",
+    "description": "Render empty state content with inherited theme tokens."
+  },
+  {
+    "name": "Result",
+    "group": "Feedback",
+    "title": "Result",
+    "description": "Explain an error or success and offer a next step."
+  },
+  {
+    "name": "Dialog",
+    "group": "Overlays",
+    "title": "Dialog",
+    "description": "Open a labeled modal with focus management and Escape dismissal."
+  },
+  {
+    "name": "AlertDialog",
+    "group": "Overlays",
+    "title": "Alert Dialog",
+    "description": "Confirm an action with initial focus on Cancel."
+  },
+  {
+    "name": "Drawer",
+    "group": "Overlays",
+    "title": "Drawer",
+    "description": "Present supporting content from the logical start or end edge."
+  },
+  {
+    "name": "Popover",
+    "group": "Overlays",
+    "title": "Popover",
+    "description": "Anchor additional content to a trigger."
+  },
+  {
+    "name": "Tooltip",
+    "group": "Overlays",
+    "title": "Tooltip",
+    "description": "Explain an existing control on focus or hover."
+  },
+  {
+    "name": "HoverCard",
+    "group": "Overlays",
+    "title": "Hover Card",
+    "description": "Anchor additional content to a trigger."
+  },
+  {
+    "name": "DropdownMenu",
+    "group": "Overlays",
+    "title": "Dropdown Menu",
+    "description": "Offer related actions from one trigger."
+  },
+  {
+    "name": "ContextMenu",
+    "group": "Overlays",
+    "title": "Context Menu",
+    "description": "Show actions on context click, long press or keyboard invocation."
+  },
+  {
+    "name": "CommandPalette",
+    "group": "Overlays",
+    "title": "Command Palette",
+    "description": "Find and execute an action by typing its name."
+  },
+  {
+    "name": "Lightbox",
+    "group": "Overlays",
+    "title": "Lightbox",
+    "description": "Enlarge a single image in an accessible modal."
+  },
+  {
+    "name": "Avatar",
+    "group": "Data display",
+    "title": "Avatar",
+    "description": "Show a portrait with a fallback when the image is unavailable."
+  },
+  {
+    "name": "AvatarGroup",
+    "group": "Data display",
+    "title": "Avatar Group",
+    "description": "Render avatar group content with inherited theme tokens."
+  },
+  {
+    "name": "Icon",
+    "group": "Data display",
+    "title": "Icon",
+    "description": "Render icon content with inherited theme tokens."
+  },
+  {
+    "name": "Tag",
+    "group": "Data display",
+    "title": "Tag",
+    "description": "Display a removable selection."
+  },
+  {
+    "name": "Table",
+    "group": "Data display",
+    "title": "Table",
+    "description": "Filter and sort keyed records with optional selection, pagination and fixed-height virtualization."
+  },
+  {
+    "name": "DataGrid",
+    "group": "Data display",
+    "title": "Data Grid",
+    "description": "Explore records with filtering, selection and a sticky header enabled."
+  },
+  {
+    "name": "VirtualList",
+    "group": "Data display",
+    "title": "Virtual List",
+    "description": "Window fixed-height rows with overscan for smooth scrolling."
+  },
+  {
+    "name": "TreeView",
+    "group": "Data display",
+    "title": "Tree View",
+    "description": "Navigate expandable nodes with arrow keys, Home, End and Enter."
+  },
+  {
+    "name": "Timeline",
+    "group": "Data display",
+    "title": "Timeline",
+    "description": "Show an ordered sequence of events."
+  },
+  {
+    "name": "Stat",
+    "group": "Data display",
+    "title": "Stat",
+    "description": "Summarize one metric with optional supporting context."
+  },
+  {
+    "name": "Meter",
+    "group": "Data display",
+    "title": "Meter",
+    "description": "Display a measured value on a known scale."
+  },
+  {
+    "name": "Calendar",
+    "group": "Data display",
+    "title": "Calendar",
+    "description": "Browse months and select a day, several dates or a range."
+  },
+  {
+    "name": "Carousel",
+    "group": "Data display",
+    "title": "Carousel",
+    "description": "Move through content manually with accessible previous and next buttons."
+  },
+  {
+    "name": "Image",
+    "group": "Data display",
+    "title": "Image",
+    "description": "Replace an unavailable image once with a fallback URL."
+  },
+  {
+    "name": "DescriptionList",
+    "group": "Data display",
+    "title": "Description List",
+    "description": "Pair term labels with corresponding values."
+  },
+  {
+    "name": "Chart",
+    "group": "Data display",
+    "title": "Chart",
+    "description": "Render a responsive single series with a text alternative for every point."
+  },
+  {
+    "name": "Navbar",
+    "group": "Navigation",
+    "title": "Navbar",
+    "description": "Render navbar content with inherited theme tokens."
+  },
+  {
+    "name": "SidebarNav",
+    "group": "Navigation",
+    "title": "Sidebar Nav",
+    "description": "Render sidebar nav content with inherited theme tokens."
+  },
+  {
+    "name": "Menu",
+    "group": "Navigation",
+    "title": "Menu",
+    "description": "Render a compact menu of commands."
+  },
+  {
+    "name": "Menubar",
+    "group": "Navigation",
+    "title": "Menubar",
+    "description": "Use arrow keys to traverse grouped application commands."
+  },
+  {
+    "name": "NavigationMenu",
+    "group": "Navigation",
+    "title": "Navigation Menu",
+    "description": "Navigate between destinations using labeled links."
+  },
+  {
+    "name": "Tabs",
+    "group": "Navigation",
+    "title": "Tabs",
+    "description": "Switch between related panels with arrow keys or pointer input."
+  },
+  {
+    "name": "Breadcrumbs",
+    "group": "Navigation",
+    "title": "Breadcrumbs",
+    "description": "Link parent locations and identify the current page."
+  },
+  {
+    "name": "Pagination",
+    "group": "Navigation",
+    "title": "Pagination",
+    "description": "Navigate a one-based page range with bounded previous and next controls."
+  },
+  {
+    "name": "Stepper",
+    "group": "Navigation",
+    "title": "Stepper",
+    "description": "Track and change a zero-based workflow step."
+  },
+  {
+    "name": "SkipLink",
+    "group": "Navigation",
+    "title": "Skip Link",
+    "description": "Render skip link content with inherited theme tokens."
+  },
+  {
+    "name": "BottomNav",
+    "group": "Navigation",
+    "title": "Bottom Nav",
+    "description": "Render bottom nav content with inherited theme tokens."
+  },
+  {
+    "name": "VisuallyHidden",
+    "group": "Utilities",
+    "title": "Visually Hidden",
+    "description": "Include descriptive text for assistive technology."
+  },
+  {
+    "name": "Portal",
+    "group": "Utilities",
+    "title": "Portal",
+    "description": "Render content into the nearest provider portal."
+  },
+  {
+    "name": "FocusTrap",
+    "group": "Utilities",
+    "title": "Focus Trap",
+    "description": "Keep focus inside a temporary interactive region."
+  },
+  {
+    "name": "Transition",
+    "group": "Utilities",
+    "title": "Transition",
+    "description": "Animate entry while honoring reduced motion."
+  },
+  {
+    "name": "ErrorBoundary",
+    "group": "Utilities",
+    "title": "Error Boundary",
+    "description": "Catch rendering errors and provide a retry callback."
+  },
+  {
+    "name": "InfiniteScroll",
+    "group": "Utilities",
+    "title": "Infinite Scroll",
+    "description": "Load additional results when the sentinel appears or the user requests more."
+  },
+  {
+    "name": "ResizablePanels",
+    "group": "Utilities",
+    "title": "Resizable Panels",
+    "description": "Resize a set of panels with pointer or keyboard handles."
+  },
+  {
+    "name": "SortableList",
+    "group": "Utilities",
+    "title": "Sortable List",
+    "description": "Reorder labeled items with drag handles, keyboard controls or move buttons."
+  },
+  {
+    "name": "RichTextEditor",
+    "group": "Utilities",
+    "title": "Rich Text Editor",
+    "description": "Edit rich text with a controlled HTML value and formatting controls."
+  },
+  {
+    "name": "Markdown",
+    "group": "Utilities",
+    "title": "Markdown",
+    "description": "Render Markdown with raw HTML disabled."
+  }
+]

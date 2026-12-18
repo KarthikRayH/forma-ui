@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Banner.stories'
+
+<Meta of={Stories} />
+
+# Banner
+
+Present a dismissible announcement.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Banner } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return <Banner>New updates are available</Banner>;\n}\n"} />
+
+- **Do** — Describe the outcome and any available next step.
+- **Don’t** — Convey status by color alone.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

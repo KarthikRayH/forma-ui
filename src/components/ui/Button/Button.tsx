@@ -6,7 +6,7 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { Spinner } from "../Spinner/index.js";
 
 export const buttonStyles = cva(
-  "fu-btn fu-inline-flex fu-items-center fu-justify-center",
+  "fu-btn ft-inline-flex ft-items-center ft-justify-center",
   {
     variants: {
       variant: {

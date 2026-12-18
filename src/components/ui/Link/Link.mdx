@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Link.stories'
+
+<Meta of={Stories} />
+
+# Link
+
+Render link content with inherited theme tokens.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Link } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Link href=\"#docs\">\n      Read the documentation\n    </Link>\n  );\n}\n"} />
+
+- **Do** — Respect the hierarchy of the surrounding page.
+- **Don’t** — Use size alone to convey document structure.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

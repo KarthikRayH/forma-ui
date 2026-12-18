@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Grid.stories'
+
+<Meta of={Stories} />
+
+# Grid
+
+Render grid content with inherited theme tokens.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Grid, Card } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Grid columns={2}>\n      {[\"One\", \"Two\", \"Three\", \"Four\"].map((s) => (\n        <Card key={s}>{s}</Card>\n      ))}\n    </Grid>\n  );\n}\n"} />
+
+- **Do** — Check nested content at narrow widths.
+- **Don’t** — Set fixed widths that force page scrolling.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

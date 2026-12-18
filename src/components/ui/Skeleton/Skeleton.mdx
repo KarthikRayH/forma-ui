@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Skeleton.stories'
+
+<Meta of={Stories} />
+
+# Skeleton
+
+Represent loading content while preserving its space.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Stack, Skeleton } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Stack>\n      <Skeleton style={{ height: 40 }} />\n      <Skeleton />\n      <Skeleton style={{ width: \"65%\" }} />\n    </Stack>\n  );\n}\n"} />
+
+- **Do** — Describe the outcome and any available next step.
+- **Don’t** — Convey status by color alone.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

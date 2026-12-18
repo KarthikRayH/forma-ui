@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Progress.stories'
+
+<Meta of={Stories} />
+
+# Progress
+
+Show determinate or indeterminate progress.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Stack, HStack, Text, Spacer, Progress } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Stack>\n      <HStack>\n        <Text>Uploading</Text>\n        <Spacer />\n        <Text>68%</Text>\n      </HStack>\n      <Progress aria-label=\"Uploading\" value={68} />\n    </Stack>\n  );\n}\n"} />
+
+- **Do** — Describe the outcome and any available next step.
+- **Don’t** — Convey status by color alone.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

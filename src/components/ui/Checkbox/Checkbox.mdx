@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Checkbox.stories'
+
+<Meta of={Stories} />
+
+# Checkbox
+
+Collect checkbox input with native form and keyboard support.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Checkbox } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <label className=\"fu-choice\">\n      <Checkbox defaultChecked /> Remember me\n    </label>\n  );\n}\n"} />
+
+- **Do** — Associate a visible label with the input and connect validation feedback.
+- **Don’t** — Rely on a placeholder as the only label.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './ToggleButton.stories'
+
+<Meta of={Stories} />
+
+# ToggleButton
+
+Toggle one pressed state.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { ToggleButton } from \"@forma-kit/ui\";\nimport { Heart } from \"lucide-react\";\n\nexport default function Example() {\n  return (\n    <ToggleButton aria-label=\"Favorite\">\n      <Heart size={18} /> Favorite\n    </ToggleButton>\n  );\n}\n"} />
+
+- **Do** — Use a verb that describes the outcome.
+- **Don’t** — Use an icon alone without an accessible name.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

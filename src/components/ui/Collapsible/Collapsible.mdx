@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Collapsible.stories'
+
+<Meta of={Stories} />
+
+# Collapsible
+
+Reveal supplementary content on demand.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Collapsible } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Collapsible label=\"Show details\">\n      Updated today\n    </Collapsible>\n  );\n}\n"} />
+
+- **Do** — Check nested content at narrow widths.
+- **Don’t** — Set fixed widths that force page scrolling.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

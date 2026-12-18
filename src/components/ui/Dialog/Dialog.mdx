@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Dialog.stories'
+
+<Meta of={Stories} />
+
+# Dialog
+
+Open a labeled modal with focus management and Escape dismissal.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Dialog, Button } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Dialog\n      title=\"Project details\"\n      description=\"Review your project settings.\"\n      trigger={<Button variant=\"outline\">Open dialog</Button>}\n    >\n      Workspace access is private.\n    </Dialog>\n  );\n}\n"} />
+
+- **Do** — Choose a focusable trigger with a clear name.
+- **Don’t** — Put essential information only behind hover.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

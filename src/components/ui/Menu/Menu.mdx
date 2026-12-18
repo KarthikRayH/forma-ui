@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Menu.stories'
+
+<Meta of={Stories} />
+
+# Menu
+
+Render a compact menu of commands.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Menu, Button } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Menu\n      trigger={<Button variant=\"outline\">Menu</Button>}\n      items={[{ label: \"New\" }, { label: \"Open\" }]}\n    />\n  );\n}\n"} />
+
+- **Do** — Indicate the current destination in text or with ARIA.
+- **Don’t** — Require a pointer to reach any destination.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

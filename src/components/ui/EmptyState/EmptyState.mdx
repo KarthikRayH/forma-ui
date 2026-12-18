@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './EmptyState.stories'
+
+<Meta of={Stories} />
+
+# EmptyState
+
+Render empty state content with inherited theme tokens.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { EmptyState, Heading, HelperText } from \"@forma-kit/ui\";\nimport { Inbox } from \"lucide-react\";\n\nexport default function Example() {\n  return (\n    <EmptyState>\n      <Inbox size={26} />\n      <Heading>No messages</Heading>\n      <HelperText>New messages appear here.</HelperText>\n    </EmptyState>\n  );\n}\n"} />
+
+- **Do** — Describe the outcome and any available next step.
+- **Don’t** — Convey status by color alone.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

@@ -121,3 +121,53 @@ export * from "./ErrorBoundary/index.js";
 export * from "./SortableList/index.js";
 export * from "./RichTextEditor/index.js";
 export * from "./Markdown/index.js";
+export {
+  Dialog as Modal,
+  type DialogProps as ModalProps,
+} from "./Dialog/index.js";
+export {
+  Drawer as Sheet,
+  type DrawerProps as SheetProps,
+} from "./Drawer/index.js";
+export { Tag as Chip, type TagProps as ChipProps } from "./Tag/index.js";
+export {
+  TreeView as Tree,
+  type TreeViewProps as TreeProps,
+} from "./TreeView/index.js";
+export {
+  Combobox as Autocomplete,
+  type ComboboxProps as AutocompleteProps,
+} from "./Combobox/index.js";
+export {
+  OTPInput as PINInput,
+  type OTPInputProps as PINInputProps,
+} from "./OTPInput/index.js";
+export {
+  FileUpload as Dropzone,
+  type FileUploadProps as DropzoneProps,
+} from "./FileUpload/index.js";
+export { Stat as KPI, type StatProps as KPIProps } from "./Stat/index.js";
+export {
+  Toast as Notification,
+  type ToastProps as NotificationProps,
+} from "./Toast/index.js";
+export {
+  Spinner as Loader,
+  type SpinnerProps as LoaderProps,
+} from "./Spinner/index.js";
+export {
+  Result as StatusPage,
+  type ResultProps as StatusPageProps,
+} from "./Result/index.js";
+export {
+  SortableList as DragAndDrop,
+  type SortableListProps as DragAndDropProps,
+} from "./SortableList/index.js";
+export {
+  Transition as Animate,
+  type TransitionProps as AnimateProps,
+} from "./Transition/index.js";
+export {
+  VirtualList as VirtualizedList,
+  type VirtualListProps as VirtualizedListProps,
+} from "./VirtualList/index.js";

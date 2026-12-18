@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './SidebarNav.stories'
+
+<Meta of={Stories} />
+
+# SidebarNav
+
+Render sidebar nav content with inherited theme tokens.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { SidebarNav, Link } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <SidebarNav>\n      <Link href=\"#components\">Components</Link>\n      <Link href=\"#examples\">Examples</Link>\n    </SidebarNav>\n  );\n}\n"} />
+
+- **Do** — Indicate the current destination in text or with ARIA.
+- **Don’t** — Require a pointer to reach any destination.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

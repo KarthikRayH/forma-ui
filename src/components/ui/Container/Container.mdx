@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Container.stories'
+
+<Meta of={Stories} />
+
+# Container
+
+Render container content with inherited theme tokens.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Container, Card } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Container>\n      <Card>Centered content</Card>\n    </Container>\n  );\n}\n"} />
+
+- **Do** — Check nested content at narrow widths.
+- **Don’t** — Set fixed widths that force page scrolling.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

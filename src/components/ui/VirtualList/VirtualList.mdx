@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './VirtualList.stories'
+
+<Meta of={Stories} />
+
+# VirtualList
+
+Window fixed-height rows with overscan for smooth scrolling.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { VirtualList } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <VirtualList\n      count={5000}\n      height={140}\n      rowHeight={32}\n      renderRow={(i) => \"Record \" + (i + 1)}\n    />\n  );\n}\n"} />
+
+- **Do** — Provide meaningful labels and a useful empty state.
+- **Don’t** — Convey values through color alone.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

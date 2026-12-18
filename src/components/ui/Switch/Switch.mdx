@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Switch.stories'
+
+<Meta of={Stories} />
+
+# Switch
+
+Turn a binary setting on or off.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { VStack, Spacer, Switch } from \"@forma-kit/ui\";\nimport { Bell, RefreshCw } from \"lucide-react\";\n\nexport default function Example() {\n  return (\n    <VStack gap={6} style={{ width: 214, maxWidth: \"100%\" }}>\n      {[\"Notifications\", \"Auto updates\"].map((label, i) => (\n        <label key={label} className=\"fu-choice\" style={{ fontWeight: 500 }}>\n          {i === 0 ? (\n            <Bell aria-hidden size={17} />\n          ) : (\n            <RefreshCw aria-hidden size={17} />\n          )}\n          {label}\n          <Spacer />\n          <Switch defaultChecked={i === 0} />\n        </label>\n      ))}\n    </VStack>\n  );\n}\n"} />
+
+- **Do** — Associate a visible label with the input and connect validation feedback.
+- **Don’t** — Rely on a placeholder as the only label.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

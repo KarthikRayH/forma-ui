@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './AspectRatio.stories'
+
+<Meta of={Stories} />
+
+# AspectRatio
+
+Reserve space for media before it loads.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { AspectRatio, Image } from \"@forma-kit/ui\";\n\nimport studio from \"./studio.webp\";\nexport default function Example() {\n  return (\n    <AspectRatio ratio={16 / 9}>\n      <Image\n        src={studio}\n        alt=\"Studio headphones\"\n        style={{ width: \"100%\", height: \"100%\", objectFit: \"cover\" }}\n      />\n    </AspectRatio>\n  );\n}\n"} />
+
+- **Do** — Check nested content at narrow widths.
+- **Don’t** — Set fixed widths that force page scrolling.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

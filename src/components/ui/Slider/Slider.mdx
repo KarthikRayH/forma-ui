@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Slider.stories'
+
+<Meta of={Stories} />
+
+# Slider
+
+Adjust a value using arrow keys or touch.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Slider } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return <Slider labels={[\"Volume\"]} defaultValue={[65]} />;\n}\n"} />
+
+- **Do** — Associate a visible label with the input and connect validation feedback.
+- **Don’t** — Rely on a placeholder as the only label.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

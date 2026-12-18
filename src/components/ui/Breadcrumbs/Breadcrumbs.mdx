@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Breadcrumbs.stories'
+
+<Meta of={Stories} />
+
+# Breadcrumbs
+
+Link parent locations and identify the current page.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Breadcrumbs } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Breadcrumbs\n      items={[{ label: \"Home\", href: \"#components\" }, { label: \"Projects\" }]}\n    />\n  );\n}\n"} />
+
+- **Do** — Indicate the current destination in text or with ARIA.
+- **Don’t** — Require a pointer to reach any destination.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

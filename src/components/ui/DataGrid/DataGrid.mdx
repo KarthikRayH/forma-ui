@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './DataGrid.stories'
+
+<Meta of={Stories} />
+
+# DataGrid
+
+Explore records with filtering, selection and a sticky header enabled.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { DataGrid } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <DataGrid\n      columns={[{ key: \"name\", label: \"Project\" }]}\n      rows={[\n        { id: \"1\", name: \"Website\" },\n        { id: \"2\", name: \"Mobile app\" },\n      ]}\n    />\n  );\n}\n"} />
+
+- **Do** — Provide meaningful labels and a useful empty state.
+- **Don’t** — Convey values through color alone.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

@@ -12,3 +12,15 @@
   --fu-shadow: none;
   --fu-gap: 8px;
 }
+[data-fu="pro"] {
+  --fu-art: linear-gradient(122deg, #241c65 29%, #4744b3 80%, #c7511c);
+}
+[data-fu="pro"] :is(.fu-switch, .fu-avatar, .fu-badge) {
+  border-radius: var(--fu-radius);
+}
+[data-fu="pro"] .fu-input {
+  border-radius: var(--fu-radius) var(--fu-radius) 0 0;
+  border: 0;
+  border-bottom: 2px solid var(--fu-outline);
+  background: var(--fu-secondary);
+}

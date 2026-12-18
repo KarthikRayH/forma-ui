@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './NumberInput.stories'
+
+<Meta of={Stories} />
+
+# NumberInput
+
+Collect number input with native form and keyboard support.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { NumberInput } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <NumberInput aria-label=\"Quantity\" min={1} defaultValue={3} />\n  );\n}\n"} />
+
+- **Do** — Associate a visible label with the input and connect validation feedback.
+- **Don’t** — Rely on a placeholder as the only label.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

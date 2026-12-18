@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Header.stories'
+
+<Meta of={Stories} />
+
+# Header
+
+Render header content with inherited theme tokens.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Header, Heading, Button } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Header>\n      <Heading>Projects</Heading>\n      <Button>New</Button>\n    </Header>\n  );\n}\n"} />
+
+- **Do** — Check nested content at narrow widths.
+- **Don’t** — Set fixed widths that force page scrolling.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

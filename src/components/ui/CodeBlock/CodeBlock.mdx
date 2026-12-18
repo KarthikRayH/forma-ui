@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './CodeBlock.stories'
+
+<Meta of={Stories} />
+
+# CodeBlock
+
+Render code block content with inherited theme tokens.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { CodeBlock } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <CodeBlock>\n      {'const mode = \"dark\"\\nconst preset = \"mixed\"'}\n    </CodeBlock>\n  );\n}\n"} />
+
+- **Do** — Respect the hierarchy of the surrounding page.
+- **Don’t** — Use size alone to convey document structure.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

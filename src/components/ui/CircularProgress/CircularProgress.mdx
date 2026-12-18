@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './CircularProgress.stories'
+
+<Meta of={Stories} />
+
+# CircularProgress
+
+Display progress in a compact ring.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { CircularProgress } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return <CircularProgress aria-label=\"Storage\" value={72} />;\n}\n"} />
+
+- **Do** — Describe the outcome and any available next step.
+- **Don’t** — Convey status by color alone.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

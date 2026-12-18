@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Timeline.stories'
+
+<Meta of={Stories} />
+
+# Timeline
+
+Show an ordered sequence of events.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Timeline } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Timeline\n      events={[\n        { time: \"09:20\", label: \"Draft created\" },\n        { time: \"10:45\", label: \"Published\" },\n      ]}\n    />\n  );\n}\n"} />
+
+- **Do** — Provide meaningful labels and a useful empty state.
+- **Don’t** — Convey values through color alone.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Box.stories'
+
+<Meta of={Stories} />
+
+# Box
+
+Render box content with inherited theme tokens.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Box } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Box\n      style={{\n        padding: 24,\n        background: \"var(--fu-secondary)\",\n        borderRadius: \"var(--fu-radius)\",\n      }}\n    >\n      Content area\n    </Box>\n  );\n}\n"} />
+
+- **Do** — Check nested content at narrow widths.
+- **Don’t** — Set fixed widths that force page scrolling.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

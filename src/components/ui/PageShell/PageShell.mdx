@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './PageShell.stories'
+
+<Meta of={Stories} />
+
+# PageShell
+
+Render page shell content with inherited theme tokens.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { PageShell, Header, Card, Footer } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <PageShell>\n      <Header>Workspace</Header>\n      <Card>Overview</Card>\n      <Footer>Team</Footer>\n    </PageShell>\n  );\n}\n"} />
+
+- **Do** — Check nested content at narrow widths.
+- **Don’t** — Set fixed widths that force page scrolling.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

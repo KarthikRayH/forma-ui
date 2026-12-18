@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Form.stories'
+
+<Meta of={Stories} />
+
+# Form
+
+Provide form context for registered fields and schema validation.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import {\n  Form,\n  Stack,\n  FormField,\n  Input,\n  Button,\n  useSchemaForm,\n} from \"@forma-kit/ui\";\n\nimport { z } from \"zod\";\nimport { useState } from \"react\";\nexport default function Example() {\n  const [message, setMessage] = useState(\"\");\n  const form = useSchemaForm(\n    z.object({ name: z.string().trim().min(1, \"Enter your name\") }),\n  );\n  return (\n    <Form\n      methods={form}\n      onSubmit={(data) => setMessage(\"Saved \" + data.name)}\n    >\n      <Stack>\n        <FormField label=\"Name\" error={form.formState.errors.name?.message}>\n          <Input {...form.register(\"name\")} />\n        </FormField>\n        <Button type=\"submit\">Save</Button>\n        <span role=\"status\">{message}</span>\n      </Stack>\n    </Form>\n  );\n}\n"} />
+
+- **Do** — Associate a visible label with the input and connect validation feedback.
+- **Don’t** — Rely on a placeholder as the only label.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

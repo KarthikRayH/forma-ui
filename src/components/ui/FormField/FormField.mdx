@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './FormField.stories'
+
+<Meta of={Stories} />
+
+# FormField
+
+Connect a label, instructions and errors to one input.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { FormField, Input } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <FormField label=\"Username\" hint=\"Use letters and numbers.\">\n      <Input placeholder=\"alex\" />\n    </FormField>\n  );\n}\n"} />
+
+- **Do** — Associate a visible label with the input and connect validation feedback.
+- **Don’t** — Rely on a placeholder as the only label.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

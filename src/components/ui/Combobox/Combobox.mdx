@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Combobox.stories'
+
+<Meta of={Stories} />
+
+# Combobox
+
+Suggest matching entries and allow free text.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Combobox } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Combobox\n      aria-label=\"Region\"\n      placeholder=\"Select a region\"\n      options={[\"Asia\", \"Europe\", \"Americas\"]}\n    />\n  );\n}\n"} />
+
+- **Do** — Associate a visible label with the input and connect validation feedback.
+- **Don’t** — Rely on a placeholder as the only label.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

@@ -1,0 +1,5 @@
+import { FileUpload } from "../../src/index";
+
+export default function Example({ args }: { args?: Record<string, unknown> }) {
+  return <FileUpload multiple {...args} />;
+}

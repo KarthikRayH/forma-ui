@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Button.stories'
+
+<Meta of={Stories} />
+
+# Button
+
+Trigger an action. Use loading to block duplicate requests.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Button } from \"@forma-kit/ui\";\nimport { Plus } from \"lucide-react\";\n\nexport default function Example() {\n  return (\n    <Button>\n      <Plus size={18} aria-hidden />\n      Create project\n    </Button>\n  );\n}\n"} />
+
+- **Do** — Use a verb that describes the outcome.
+- **Don’t** — Use an icon alone without an accessible name.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

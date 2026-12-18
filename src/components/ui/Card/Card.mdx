@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Card.stories'
+
+<Meta of={Stories} />
+
+# Card
+
+Render card content with inherited theme tokens.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Card, HStack } from \"@forma-kit/ui\";\nimport { Nfc } from \"lucide-react\";\n\nexport default function Example() {\n  return (\n    <Card\n      style={{\n        width: 238,\n        maxWidth: \"100%\",\n        aspectRatio: \"1.72\",\n        padding: \"16px 19px\",\n        position: \"relative\",\n        overflow: \"hidden\",\n        color: \"white\",\n        border: \"none\",\n        background:\n          \"var(--fu-art,radial-gradient(110% 140% at 100% 120%, #ffadce 0%,#bb72fa 40%,transparent 70%),linear-gradient(125deg,#1c1159,#5c37e3 51%,#9988ff))\",\n        boxShadow: \"0 10px 20px -8px #4723c160\",\n        display: \"flex\",\n        flexDirection: \"column\",\n        justifyContent: \"space-between\",\n      }}\n    >\n      <svg\n        viewBox=\"0 0 240 140\"\n        aria-hidden\n        style={{\n          position: \"absolute\",\n          inset: 0,\n          width: \"100%\",\n          height: \"100%\",\n        }}\n      >\n        {Array.from({ length: 42 }, (_, i) => (\n          <path\n            key={i}\n            d={`M ${i * 2 - 50} 158 C 65 ${12 + i * 3}, 145 ${185 - i * 3}, ${220 + i * 2} -22`}\n            fill=\"none\"\n            stroke=\"white\"\n            opacity={0.36}\n            strokeWidth=\".6\"\n          />\n        ))}\n      </svg>\n      <HStack style={{ justifyContent: \"space-between\", position: \"relative\" }}>\n        <strong style={{ letterSpacing: \"-.04em\" }}>Forma</strong>\n        <Nfc size={20} aria-hidden />\n      </HStack>\n      <HStack style={{ position: \"relative\", justifyContent: \"space-between\" }}>\n        <span style={{ fontSize: 14, letterSpacing: 1 }}>•••• 4829</span>\n        <strong\n          style={{ fontSize: 19, letterSpacing: \"-.04em\", fontStyle: \"italic\" }}\n        >\n          VISA\n        </strong>\n      </HStack>\n    </Card>\n  );\n}\n"} />
+
+- **Do** — Check nested content at narrow widths.
+- **Don’t** — Set fixed widths that force page scrolling.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

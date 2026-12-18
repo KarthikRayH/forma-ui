@@ -11,6 +11,7 @@ export const CodeBlock = React.forwardRef<HTMLPreElement, CodeBlockProps>(
     const Element = asChild ? Slot.Root : "pre";
     return (
       <Element
+        tabIndex={0}
         {...props}
         ref={ref}
         className={cn("fu-code fu-block", className)}

@@ -154,7 +154,7 @@
 
 ## Integration
 
-- [ ] Catalog, installation and example with backend
-- [ ] Storybook and usage documentation
-- [ ] Package consumer test and responsive browser review
+- [x] Catalog, installation and example with backend
+- [x] Storybook and usage documentation
+- [x] Package consumer test and responsive browser review
 

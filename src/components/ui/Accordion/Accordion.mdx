@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Accordion.stories'
+
+<Meta of={Stories} />
+
+# Accordion
+
+Organize sections that expand with keyboard or pointer input.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Accordion } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Accordion\n      type=\"single\"\n      collapsible\n      items={[\n        {\n          value: \"a\",\n          label: \"What’s included?\",\n          content: \"All components and four presets.\",\n        },\n        {\n          value: \"b\",\n          label: \"Can I customize it?\",\n          content: \"Override CSS tokens.\",\n        },\n      ]}\n    />\n  );\n}\n"} />
+
+- **Do** — Check nested content at narrow widths.
+- **Don’t** — Set fixed widths that force page scrolling.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

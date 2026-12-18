@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Tooltip.stories'
+
+<Meta of={Stories} />
+
+# Tooltip
+
+Explain an existing control on focus or hover.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Tooltip, Button } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Tooltip\n      trigger={<Button variant=\"outline\">Hover or focus</Button>}\n    >\n      More information\n    </Tooltip>\n  );\n}\n"} />
+
+- **Do** — Choose a focusable trigger with a clear name.
+- **Don’t** — Put essential information only behind hover.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

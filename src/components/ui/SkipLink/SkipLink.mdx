@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './SkipLink.stories'
+
+<Meta of={Stories} />
+
+# SkipLink
+
+Render skip link content with inherited theme tokens.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { SkipLink } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <SkipLink\n      style={{\n        position: \"static\",\n        clipPath: \"none\",\n        height: \"auto\",\n        width: \"auto\",\n      }}\n    >\n      Skip to content\n    </SkipLink>\n  );\n}\n"} />
+
+- **Do** — Indicate the current destination in text or with ARIA.
+- **Don’t** — Require a pointer to reach any destination.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

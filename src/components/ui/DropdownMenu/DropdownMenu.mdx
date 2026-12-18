@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './DropdownMenu.stories'
+
+<Meta of={Stories} />
+
+# DropdownMenu
+
+Offer related actions from one trigger.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { DropdownMenu, Button } from \"@forma-kit/ui\";\nimport { ChevronDown } from \"lucide-react\";\n\nexport default function Example() {\n  return (\n    <DropdownMenu\n      trigger={\n        <Button variant=\"outline\">\n          Options <ChevronDown size={16} />\n        </Button>\n      }\n      items={[{ label: \"Edit\" }, { label: \"Duplicate\" }]}\n    />\n  );\n}\n"} />
+
+- **Do** — Choose a focusable trigger with a clear name.
+- **Don’t** — Put essential information only behind hover.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

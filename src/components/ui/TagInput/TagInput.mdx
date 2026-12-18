@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './TagInput.stories'
+
+<Meta of={Stories} />
+
+# TagInput
+
+Add unique tags with Enter or comma and remove them individually.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { TagInput } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <TagInput\n      aria-label=\"Tags\"\n      placeholder=\"New tag\"\n      defaultValue={[\"Design\", \"React\"]}\n    />\n  );\n}\n"} />
+
+- **Do** — Associate a visible label with the input and connect validation feedback.
+- **Don’t** — Rely on a placeholder as the only label.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

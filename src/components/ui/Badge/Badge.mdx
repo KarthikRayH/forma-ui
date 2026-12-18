@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Badge.stories'
+
+<Meta of={Stories} />
+
+# Badge
+
+Label a category or state using text and an optional indicator.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Flex, Badge } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Flex gap={9} style={{ maxWidth: 230, justifyContent: \"center\" }}>\n      <Badge intent=\"success\" dot>\n        Active\n      </Badge>\n      <Badge intent=\"warning\" dot>\n        Pending\n      </Badge>\n      <Badge intent=\"info\" dot>\n        In review\n      </Badge>\n      <Badge intent=\"danger\" dot>\n        Failed\n      </Badge>\n    </Flex>\n  );\n}\n"} />
+
+- **Do** — Describe the outcome and any available next step.
+- **Don’t** — Convey status by color alone.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

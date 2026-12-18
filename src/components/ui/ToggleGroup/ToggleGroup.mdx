@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './ToggleGroup.stories'
+
+<Meta of={Stories} />
+
+# ToggleGroup
+
+Choose one or several options using roving focus.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { ToggleGroup } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <ToggleGroup\n      aria-label=\"Period\"\n      type=\"single\"\n      defaultValue=\"day\"\n      options={[\n        { label: \"Day\", value: \"day\" },\n        { label: \"Week\", value: \"week\" },\n        { label: \"Month\", value: \"month\" },\n      ]}\n    />\n  );\n}\n"} />
+
+- **Do** — Use a verb that describes the outcome.
+- **Don’t** — Use an icon alone without an accessible name.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

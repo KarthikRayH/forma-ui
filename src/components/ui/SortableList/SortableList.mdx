@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './SortableList.stories'
+
+<Meta of={Stories} />
+
+# SortableList
+
+Reorder labeled items with drag handles, keyboard controls or move buttons.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { SortableList } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <SortableList\n      defaultItems={[\n        { id: \"1\", label: \"Draft\" },\n        { id: \"2\", label: \"Publish\" },\n      ]}\n    />\n  );\n}\n"} />
+
+- **Do** — Check focus and keyboard behavior in the surrounding interface.
+- **Don’t** — Assume motion or drag gestures are always available.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

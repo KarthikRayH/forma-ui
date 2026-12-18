@@ -27,6 +27,7 @@ export const Dialog = React.forwardRef<HTMLDivElement, DialogProps>(
     ref,
   ) {
     const target = usePortalTarget();
+    const prior = React.useRef<HTMLElement | null>(null);
     return (
       <D.Root {...props}>
         {trigger && <D.Trigger asChild>{trigger}</D.Trigger>}
@@ -35,6 +36,24 @@ export const Dialog = React.forwardRef<HTMLDivElement, DialogProps>(
           <D.Content
             {...(!description ? { "aria-describedby": undefined } : {})}
             {...contentProps}
+            onOpenAutoFocus={(event) => {
+              prior.current =
+                document.activeElement instanceof HTMLElement
+                  ? document.activeElement
+                  : null;
+              contentProps?.onOpenAutoFocus?.(event);
+            }}
+            onCloseAutoFocus={(event) => {
+              contentProps?.onCloseAutoFocus?.(event);
+              if (
+                !trigger &&
+                !event.defaultPrevented &&
+                prior.current?.isConnected
+              ) {
+                event.preventDefault();
+                prior.current.focus();
+              }
+            }}
             className={cn("fu-modal", className)}
             ref={ref}
           >

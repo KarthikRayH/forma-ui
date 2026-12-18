@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Flex.stories'
+
+<Meta of={Stories} />
+
+# Flex
+
+Render flex content with inherited theme tokens.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Flex, Badge } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Flex>\n      <Badge>Design</Badge>\n      <Badge intent=\"info\">Product</Badge>\n      <Badge intent=\"success\">Engineering</Badge>\n    </Flex>\n  );\n}\n"} />
+
+- **Do** — Check nested content at narrow widths.
+- **Don’t** — Set fixed widths that force page scrolling.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

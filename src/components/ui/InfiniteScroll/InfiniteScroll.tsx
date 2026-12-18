@@ -13,6 +13,7 @@ export const InfiniteScroll = React.forwardRef<
   { children, hasMore, loading, loadMore, ...props },
   ref,
 ) {
+  const childCount = React.Children.count(children);
   const sentinel = React.useRef<HTMLButtonElement>(null);
   const latest = React.useRef(loadMore);
   React.useEffect(() => {
@@ -34,7 +35,7 @@ export const InfiniteScroll = React.forwardRef<
     });
     watch.observe(sentinel.current);
     return () => watch.disconnect();
-  }, [hasMore, loading, React.Children.count(children)]);
+  }, [hasMore, loading, childCount]);
   return (
     <div {...props} ref={ref}>
       {children}

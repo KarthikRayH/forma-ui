@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Fieldset.stories'
+
+<Meta of={Stories} />
+
+# Fieldset
+
+Render fieldset content with inherited theme tokens.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Fieldset, Checkbox } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Fieldset>\n      <legend>Preferences</legend>\n      <label className=\"fu-choice\">\n        <Checkbox /> Product updates\n      </label>\n    </Fieldset>\n  );\n}\n"} />
+
+- **Do** — Associate a visible label with the input and connect validation feedback.
+- **Don’t** — Rely on a placeholder as the only label.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

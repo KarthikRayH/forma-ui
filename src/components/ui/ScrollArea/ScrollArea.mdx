@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './ScrollArea.stories'
+
+<Meta of={Stories} />
+
+# ScrollArea
+
+Scroll overflow within a constrained viewport.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { ScrollArea, List } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <ScrollArea style={{ height: 126 }}>\n      <List>\n        {Array.from({ length: 20 }, (_, i) => (\n          <li key={i}>Document {i + 1}</li>\n        ))}\n      </List>\n    </ScrollArea>\n  );\n}\n"} />
+
+- **Do** — Check nested content at narrow widths.
+- **Don’t** — Set fixed widths that force page scrolling.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

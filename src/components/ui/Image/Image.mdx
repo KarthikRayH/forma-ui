@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Image.stories'
+
+<Meta of={Stories} />
+
+# Image
+
+Replace an unavailable image once with a fallback URL.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Image } from \"@forma-kit/ui\";\n\nimport studio from \"./studio.webp\";\nexport default function Example() {\n  return (\n    <Image\n      alt=\"Studio headphones\"\n      src={studio}\n      style={{ height: 146, width: \"100%\", objectFit: \"cover\" }}\n    />\n  );\n}\n"} />
+
+- **Do** — Provide meaningful labels and a useful empty state.
+- **Don’t** — Convey values through color alone.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

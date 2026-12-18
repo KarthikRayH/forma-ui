@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './FocusTrap.stories'
+
+<Meta of={Stories} />
+
+# FocusTrap
+
+Keep focus inside a temporary interactive region.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Box, FocusTrap, Button } from \"@forma-kit/ui\";\n\nimport { useState } from \"react\";\nexport default function Example() {\n  const [active, setActive] = useState(false);\n\n  return (\n    <Box>\n      {active ? (\n        <FocusTrap>\n          <Button onClick={() => setActive(false)}>Release focus</Button>\n        </FocusTrap>\n      ) : (\n        <Button onClick={() => setActive(true)}>Trap focus</Button>\n      )}\n    </Box>\n  );\n}\n"} />
+
+- **Do** — Check focus and keyboard behavior in the surrounding interface.
+- **Don’t** — Assume motion or drag gestures are always available.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

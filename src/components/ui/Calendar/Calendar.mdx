@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Calendar.stories'
+
+<Meta of={Stories} />
+
+# Calendar
+
+Browse months and select a day, several dates or a range.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Calendar } from \"@forma-kit/ui\";\n\nimport { useState } from \"react\";\nexport default function Example() {\n  const [day, setDay] = useState<Date | undefined>(new Date(2026, 7, 14));\n\n  return (\n    <Calendar\n      mode=\"single\"\n      selected={day}\n      onSelect={setDay}\n      defaultMonth={new Date(2026, 7, 1)}\n    />\n  );\n}\n"} />
+
+- **Do** — Provide meaningful labels and a useful empty state.
+- **Don’t** — Convey values through color alone.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Portal.stories'
+
+<Meta of={Stories} />
+
+# Portal
+
+Render content into the nearest provider portal.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Box, Portal, VisuallyHidden } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Box>\n      Portal host\n      <Portal>\n        <VisuallyHidden>Portaled content</VisuallyHidden>\n      </Portal>\n    </Box>\n  );\n}\n"} />
+
+- **Do** — Check focus and keyboard behavior in the surrounding interface.
+- **Don’t** — Assume motion or drag gestures are always available.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

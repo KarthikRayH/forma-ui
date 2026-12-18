@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Transition.stories'
+
+<Meta of={Stories} />
+
+# Transition
+
+Animate entry while honoring reduced motion.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Stack, Button, Transition } from \"@forma-kit/ui\";\n\nimport { useState } from \"react\";\nexport default function Example() {\n  const [open, setOpen] = useState(false);\n\n  return (\n    <Stack>\n      <Button variant=\"outline\" onClick={() => setOpen(!open)}>\n        Toggle visibility\n      </Button>\n      <Transition show={open}>\n        Content revealed\n      </Transition>\n    </Stack>\n  );\n}\n"} />
+
+- **Do** — Check focus and keyboard behavior in the surrounding interface.
+- **Don’t** — Assume motion or drag gestures are always available.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

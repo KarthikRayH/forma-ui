@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Alert.stories'
+
+<Meta of={Stories} />
+
+# Alert
+
+Announce time-sensitive information with a visible status icon.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Alert } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Alert intent=\"success\">\n      Changes saved successfully\n    </Alert>\n  );\n}\n"} />
+
+- **Do** — Describe the outcome and any available next step.
+- **Don’t** — Convey status by color alone.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

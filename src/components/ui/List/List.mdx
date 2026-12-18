@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './List.stories'
+
+<Meta of={Stories} />
+
+# List
+
+Render list content with inherited theme tokens.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { List } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <List>\n      <li>Design tokens</li>\n      <li>Components</li>\n      <li>Examples</li>\n    </List>\n  );\n}\n"} />
+
+- **Do** — Respect the hierarchy of the surrounding page.
+- **Don’t** — Use size alone to convey document structure.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

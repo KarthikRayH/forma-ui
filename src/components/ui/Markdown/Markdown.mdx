@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Markdown.stories'
+
+<Meta of={Stories} />
+
+# Markdown
+
+Render Markdown with raw HTML disabled.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Markdown } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return <Markdown>{\"**Markdown** with *emphasis*.\"}</Markdown>;\n}\n"} />
+
+- **Do** — Check focus and keyboard behavior in the surrounding interface.
+- **Don’t** — Assume motion or drag gestures are always available.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

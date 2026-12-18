@@ -10,3 +10,15 @@
   --fu-shadow: none;
   --fu-border: #dedede;
 }
+[data-fu="astryx"] {
+  --fu-art: linear-gradient(120deg, #0c0c0c, #323232 65%, #666);
+}
+[data-fu="astryx"] .fu-badge {
+  padding-inline: 0.92em;
+}
+[data-fu="astryx"] .fu-btn {
+  padding-inline: 20px;
+}
+[data-fu="astryx"] .fu-icon-btn {
+  padding-inline: 0;
+}

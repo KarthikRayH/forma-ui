@@ -115,6 +115,7 @@ export const Table = React.forwardRef<HTMLTableElement, TableProps>(
         )}
         <div
           ref={viewport}
+          tabIndex={0}
           style={{ overflow: "auto", maxHeight: height }}
           onScroll={
             virtual ? (e) => setScroll(e.currentTarget.scrollTop) : undefined

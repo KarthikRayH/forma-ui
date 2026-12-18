@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Table.stories'
+
+<Meta of={Stories} />
+
+# Table
+
+Filter and sort keyed records with optional selection, pagination and fixed-height virtualization.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Table } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Table\n      columns={[\n        { key: \"name\", label: \"Name\" },\n        { key: \"role\", label: \"Role\" },\n      ]}\n      rows={[\n        { id: \"1\", name: \"Alex\", role: \"Editor\" },\n        { id: \"2\", name: \"Sam\", role: \"Admin\" },\n      ]}\n    />\n  );\n}\n"} />
+
+- **Do** — Provide meaningful labels and a useful empty state.
+- **Don’t** — Convey values through color alone.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Navbar.stories'
+
+<Meta of={Stories} />
+
+# Navbar
+
+Render navbar content with inherited theme tokens.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Navbar, Link } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Navbar>\n      <strong>Forma</strong>\n      <Link href=\"#docs\">Docs</Link>\n    </Navbar>\n  );\n}\n"} />
+
+- **Do** — Indicate the current destination in text or with ARIA.
+- **Don’t** — Require a pointer to reach any destination.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

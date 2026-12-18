@@ -1,3 +1,6 @@
+import "@fontsource-variable/inter/index.css";
+import "@fontsource-variable/figtree/index.css";
+import "@fontsource-variable/roboto/index.css";
 import type { Preview } from "@storybook/react-vite";
 import { ThemeProvider } from "../src/theme.js";
 import "../src/styles/index.css";

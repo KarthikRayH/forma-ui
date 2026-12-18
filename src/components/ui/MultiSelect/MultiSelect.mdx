@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './MultiSelect.stories'
+
+<Meta of={Stories} />
+
+# MultiSelect
+
+Select multiple values in a native list box.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { MultiSelect } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <MultiSelect\n      aria-label=\"Teams\"\n      size={3}\n      defaultValue={[\"design\"]}\n      options={[\n        { value: \"design\", label: \"Design\" },\n        { value: \"sales\", label: \"Sales\" },\n        { value: \"product\", label: \"Product\" },\n      ]}\n    />\n  );\n}\n"} />
+
+- **Do** — Associate a visible label with the input and connect validation feedback.
+- **Don’t** — Rely on a placeholder as the only label.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

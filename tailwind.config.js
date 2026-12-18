@@ -1,7 +1,7 @@
 export default {
   content: ["./src/**/*.{ts,tsx}"],
   corePlugins: { preflight: false },
-  prefix: "fu-",
+  prefix: "ft-",
   theme: {
     extend: {
       colors: Object.fromEntries(

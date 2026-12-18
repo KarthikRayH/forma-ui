@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Sidebar.stories'
+
+<Meta of={Stories} />
+
+# Sidebar
+
+Render sidebar content with inherited theme tokens.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Sidebar, SidebarNav, Link } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Sidebar>\n      <SidebarNav>\n        <Link href=\"#projects\">Projects</Link>\n        <Link href=\"#people\">People</Link>\n      </SidebarNav>\n    </Sidebar>\n  );\n}\n"} />
+
+- **Do** — Check nested content at narrow widths.
+- **Don’t** — Set fixed widths that force page scrolling.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

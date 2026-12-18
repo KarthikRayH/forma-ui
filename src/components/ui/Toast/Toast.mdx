@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Toast.stories'
+
+<Meta of={Stories} />
+
+# Toast
+
+Show queued notifications with swipe and keyboard dismissal.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { ToastProvider, Button, Toast } from \"@forma-kit/ui\";\n\nimport { useState } from \"react\";\nexport default function Example() {\n  const [open, setOpen] = useState(false);\n\n  return (\n    <ToastProvider>\n      <Button onClick={() => setOpen(true)}>Show notification</Button>\n      <Toast title=\"Changes saved\" open={open} onOpenChange={setOpen}>\n        Your profile is up to date.\n      </Toast>\n    </ToastProvider>\n  );\n}\n"} />
+
+- **Do** — Describe the outcome and any available next step.
+- **Don’t** — Convey status by color alone.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

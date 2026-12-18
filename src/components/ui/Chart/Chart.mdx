@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Chart.stories'
+
+<Meta of={Stories} />
+
+# Chart
+
+Render a responsive single series with a text alternative for every point.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { VStack, HelperText, HStack, Badge, Chart } from \"@forma-kit/ui\";\nimport { TrendingUp } from \"lucide-react\";\n\nexport default function Example() {\n  return (\n    <VStack gap={4} style={{ width: 222, maxWidth: \"100%\" }}>\n      <HelperText>Total revenue</HelperText>\n      <HStack>\n        <strong style={{ fontSize: 22, letterSpacing: \"-.04em\" }}>\n          $24,680\n        </strong>\n        <Badge intent=\"success\">\n          <TrendingUp size={13} />\n          12.4%\n        </Badge>\n      </HStack>\n      <Chart\n        type=\"area\"\n        label=\"Revenue\"\n        data={[14, 24, 19, 40, 32, 46, 39, 64, 56, 69, 90, 73, 86, 98]}\n      />\n    </VStack>\n  );\n}\n"} />
+
+- **Do** — Provide meaningful labels and a useful empty state.
+- **Don’t** — Convey values through color alone.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

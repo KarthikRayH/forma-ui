@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './ErrorBoundary.stories'
+
+<Meta of={Stories} />
+
+# ErrorBoundary
+
+Catch rendering errors and provide a retry callback.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { ErrorBoundary, Button, Alert } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <ErrorBoundary\n      fallback={(_error, retry) => <Button onClick={retry}>Retry</Button>}\n    >\n      <Alert intent=\"success\">Rendering normally</Alert>\n    </ErrorBoundary>\n  );\n}\n"} />
+
+- **Do** — Check focus and keyboard behavior in the surrounding interface.
+- **Don’t** — Assume motion or drag gestures are always available.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

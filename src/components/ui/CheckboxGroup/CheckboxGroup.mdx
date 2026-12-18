@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './CheckboxGroup.stories'
+
+<Meta of={Stories} />
+
+# CheckboxGroup
+
+Select any number of options from a labeled set.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { CheckboxGroup } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <CheckboxGroup\n      label=\"Channels\"\n      defaultValue={[\"email\"]}\n      options={[\n        { value: \"email\", label: \"Email\" },\n        { value: \"sms\", label: \"SMS\" },\n      ]}\n    />\n  );\n}\n"} />
+
+- **Do** — Associate a visible label with the input and connect validation feedback.
+- **Don’t** — Rely on a placeholder as the only label.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

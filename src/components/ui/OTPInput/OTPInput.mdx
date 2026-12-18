@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './OTPInput.stories'
+
+<Meta of={Stories} />
+
+# OTPInput
+
+Enter a one-time code with paste support.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { OTPInput } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return <OTPInput length={4} defaultValue=\"28\" />;\n}\n"} />
+
+- **Do** — Associate a visible label with the input and connect validation feedback.
+- **Don’t** — Rely on a placeholder as the only label.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

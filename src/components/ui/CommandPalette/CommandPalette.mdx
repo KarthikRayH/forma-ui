@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './CommandPalette.stories'
+
+<Meta of={Stories} />
+
+# CommandPalette
+
+Find and execute an action by typing its name.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { CommandPalette, Button, Kbd } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <CommandPalette\n      trigger={\n        <Button variant=\"outline\">\n          Commands <Kbd>⌘ K</Kbd>\n        </Button>\n      }\n      items={[{ label: \"New project\" }, { label: \"Invite a member\" }]}\n    />\n  );\n}\n"} />
+
+- **Do** — Choose a focusable trigger with a clear name.
+- **Don’t** — Put essential information only behind hover.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

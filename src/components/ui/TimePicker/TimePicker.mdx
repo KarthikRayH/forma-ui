@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './TimePicker.stories'
+
+<Meta of={Stories} />
+
+# TimePicker
+
+Collect time input with native form and keyboard support.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { TimePicker } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <TimePicker aria-label=\"Meeting time\" defaultValue=\"09:30\" />\n  );\n}\n"} />
+
+- **Do** — Associate a visible label with the input and connect validation feedback.
+- **Don’t** — Rely on a placeholder as the only label.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

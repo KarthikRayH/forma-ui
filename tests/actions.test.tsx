@@ -33,3 +33,10 @@ it("opens accordion items on space", async () => {
   await user.keyboard(" ");
   expect(screen.getByText("More")).toBeVisible();
 });
+
+it("makes overflowing code reachable by keyboard", async () => {
+  const { CodeBlock } = await import("../src");
+  render(<CodeBlock>npm install ./forma-kit-ui-1.0.0.tgz</CodeBlock>);
+  await userEvent.setup().tab();
+  expect(screen.getByText(/npm install/)).toHaveFocus();
+});

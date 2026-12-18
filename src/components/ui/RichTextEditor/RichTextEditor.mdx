@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './RichTextEditor.stories'
+
+<Meta of={Stories} />
+
+# RichTextEditor
+
+Edit rich text with a controlled HTML value and formatting controls.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { RichTextEditor } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return <RichTextEditor defaultValue=\"<p>Edit this text</p>\" />;\n}\n"} />
+
+- **Do** — Check focus and keyboard behavior in the surrounding interface.
+- **Don’t** — Assume motion or drag gestures are always available.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

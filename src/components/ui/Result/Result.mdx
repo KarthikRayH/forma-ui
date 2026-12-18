@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Result.stories'
+
+<Meta of={Stories} />
+
+# Result
+
+Explain an error or success and offer a next step.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Result, Link } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Result status={404}>\n      <Link href=\"#components\">Go home</Link>\n    </Result>\n  );\n}\n"} />
+
+- **Do** — Describe the outcome and any available next step.
+- **Don’t** — Convey status by color alone.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Popover.stories'
+
+<Meta of={Stories} />
+
+# Popover
+
+Anchor additional content to a trigger.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Popover, Button } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Popover\n      trigger={<Button variant=\"outline\">View details</Button>}\n    >\n      Visible to your team\n    </Popover>\n  );\n}\n"} />
+
+- **Do** — Choose a focusable trigger with a clear name.
+- **Don’t** — Put essential information only behind hover.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

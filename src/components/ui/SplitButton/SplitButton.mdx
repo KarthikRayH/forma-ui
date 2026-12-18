@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './SplitButton.stories'
+
+<Meta of={Stories} />
+
+# SplitButton
+
+Pair the default action with a menu of alternatives.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { SplitButton } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <SplitButton\n      items={[{ label: \"Save as draft\" }, { label: \"Export\" }]}\n    >\n      Publish\n    </SplitButton>\n  );\n}\n"} />
+
+- **Do** — Use a verb that describes the outcome.
+- **Don’t** — Use an icon alone without an accessible name.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

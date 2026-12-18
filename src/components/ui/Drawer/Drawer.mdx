@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Drawer.stories'
+
+<Meta of={Stories} />
+
+# Drawer
+
+Present supporting content from the logical start or end edge.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Drawer, Button, Switch } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Drawer\n      title=\"Preferences\"\n      trigger={<Button variant=\"outline\">Open drawer</Button>}\n    >\n      <label className=\"fu-choice\">\n        <Switch /> Email updates\n      </label>\n    </Drawer>\n  );\n}\n"} />
+
+- **Do** — Choose a focusable trigger with a clear name.
+- **Don’t** — Put essential information only behind hover.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

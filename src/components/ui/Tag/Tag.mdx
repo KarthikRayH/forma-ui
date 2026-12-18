@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Tag.stories'
+
+<Meta of={Stories} />
+
+# Tag
+
+Display a removable selection.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Box, Button, Tag } from \"@forma-kit/ui\";\n\nimport { useState } from \"react\";\nexport default function Example() {\n  const [removed, setRemoved] = useState(false);\n\n  return (\n    <Box>\n      {removed ? (\n        <Button variant=\"outline\" onClick={() => setRemoved(false)}>\n          Restore tag\n        </Button>\n      ) : (\n        <Tag onRemove={() => setRemoved(true)}>\n          TypeScript\n        </Tag>\n      )}\n    </Box>\n  );\n}\n"} />
+
+- **Do** — Provide meaningful labels and a useful empty state.
+- **Don’t** — Convey values through color alone.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Indicator.stories'
+
+<Meta of={Stories} />
+
+# Indicator
+
+Attach a count or status label to a control.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Indicator, IconButton } from \"@forma-kit/ui\";\nimport { Bell } from \"lucide-react\";\n\nexport default function Example() {\n  return (\n    <Indicator label=\"3\">\n      <IconButton variant=\"outline\" aria-label=\"Notifications\">\n        <Bell size={20} />\n      </IconButton>\n    </Indicator>\n  );\n}\n"} />
+
+- **Do** — Describe the outcome and any available next step.
+- **Don’t** — Convey status by color alone.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

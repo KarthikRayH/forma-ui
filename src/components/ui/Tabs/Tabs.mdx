@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Tabs.stories'
+
+<Meta of={Stories} />
+
+# Tabs
+
+Switch between related panels with arrow keys or pointer input.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Tabs } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return (\n    <Tabs\n      label=\"Content\"\n      items={[\n        { label: \"Overview\", value: \"a\", content: \"Project overview\" },\n        { label: \"Activity\", value: \"b\", content: \"Latest activity\" },\n      ]}\n    />\n  );\n}\n"} />
+
+- **Do** — Indicate the current destination in text or with ARIA.
+- **Don’t** — Require a pointer to reach any destination.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />

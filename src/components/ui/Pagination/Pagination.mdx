@@ -1,0 +1,22 @@
+import { Meta, Canvas, Controls, Source } from '@storybook/addon-docs/blocks'
+import * as Stories from './Pagination.stories'
+
+<Meta of={Stories} />
+
+# Pagination
+
+Navigate a one-based page range with bounded previous and next controls.
+
+<Canvas of={Stories.Default} />
+
+## Usage
+
+<Source language="tsx" code={"import { Pagination } from \"@forma-kit/ui\";\n\nexport default function Example() {\n  return <Pagination pages={8} defaultPage={2} />;\n}\n"} />
+
+- **Do** — Indicate the current destination in text or with ARIA.
+- **Don’t** — Require a pointer to reach any destination.
+
+## Playground
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />
