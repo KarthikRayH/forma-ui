@@ -951,3 +951,41 @@ textarea.fu-input {
   color: var(--fu-primary);
   box-shadow: inset 0 -2px currentColor;
 }
+
+.fu-handle {
+  background: var(--fu-border);
+  border-radius: 8px;
+  margin: 0 8px;
+  width: 8px;
+}
+.fu-handle[data-panel-group-direction="vertical"] {
+  height: 8px;
+  width: auto;
+  margin: 8px 0;
+}
+.fu-handle:hover,
+.fu-handle:focus {
+  background: var(--fu-primary);
+}
+.fu-sortable {
+  padding: 0;
+}
+.fu-sortable li {
+  display: flex;
+  align-items: center;
+  background: var(--fu-surface);
+  border-bottom: 1px solid var(--fu-border);
+}
+.fu-sortable li > span {
+  flex: 1;
+}
+.fu-transition {
+  animation: fu-in var(--fu-speed) var(--fu-ease);
+}
+.fu-editor .tiptap {
+  padding: 12px;
+  min-height: 7rem;
+}
+.fu-editor [aria-pressed="true"] {
+  background: var(--fu-secondary);
+}

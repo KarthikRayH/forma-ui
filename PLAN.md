@@ -22,7 +22,7 @@
 - [x] ScrollArea
 - [x] Collapsible
 - [x] Accordion
-- [ ] SplitPane
+- [x] SplitPane
 
 ## Typography
 
@@ -144,13 +144,13 @@
 - [x] VisuallyHidden
 - [x] Portal
 - [x] FocusTrap
-- [ ] Transition
-- [ ] ErrorBoundary
-- [ ] InfiniteScroll
-- [ ] ResizablePanels
-- [ ] SortableList
-- [ ] RichTextEditor
-- [ ] Markdown
+- [x] Transition
+- [x] ErrorBoundary
+- [x] InfiniteScroll
+- [x] ResizablePanels
+- [x] SortableList
+- [x] RichTextEditor
+- [x] Markdown
 
 ## Integration
 
