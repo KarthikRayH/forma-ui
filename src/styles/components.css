@@ -923,3 +923,31 @@ textarea.fu-input {
   color: var(--fu-primary);
   font-weight: 700;
 }
+
+.fu-steps,
+.fu-tabs [role="tablist"] {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  padding: 0;
+  list-style: none;
+  font-size: var(--fu-sm);
+}
+.fu-tabs [role="tablist"] {
+  border-bottom: 1px solid var(--fu-border);
+  margin-bottom: var(--fu-gap);
+}
+.fu-tabs [role="tablist"][aria-orientation="vertical"] {
+  flex-direction: column;
+  align-items: stretch;
+}
+.fu-tabs [role="tab"] {
+  border-radius: 0;
+  color: var(--fu-muted);
+}
+.fu-tabs [role="tab"][data-state="active"],
+.fu-steps [aria-current="page"] {
+  color: var(--fu-primary);
+  box-shadow: inset 0 -2px currentColor;
+}

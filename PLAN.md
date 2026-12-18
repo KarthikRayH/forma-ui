@@ -129,13 +129,13 @@
 
 - [x] Navbar
 - [x] SidebarNav
-- [ ] Menu
-- [ ] Menubar
-- [ ] NavigationMenu
-- [ ] Tabs
-- [ ] Breadcrumbs
+- [x] Menu
+- [x] Menubar
+- [x] NavigationMenu
+- [x] Tabs
+- [x] Breadcrumbs
 - [x] Pagination
-- [ ] Stepper
+- [x] Stepper
 - [x] SkipLink
 - [x] BottomNav
 
