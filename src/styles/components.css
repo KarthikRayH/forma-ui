@@ -780,3 +780,146 @@ textarea.fu-input {
     opacity: 1;
   }
 }
+
+.fu-pages {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: var(--fu-sm);
+  font-variant-numeric: tabular-nums;
+}
+.fu-pages:dir(rtl) svg {
+  transform: rotate(180deg);
+}
+.fu-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  font-size: var(--fu-sm);
+  white-space: nowrap;
+}
+.fu-table td,
+.fu-table th {
+  padding: 0 12px;
+  text-align: start;
+  border-bottom: 1px solid var(--fu-border);
+}
+.fu-table th {
+  background: var(--fu-secondary);
+  font-weight: 600;
+  min-height: 44px;
+}
+.fu-table th button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: inherit;
+  padding: 0;
+  min-height: 44px;
+  border: 0;
+  background: none;
+}
+.fu-table tbody tr:hover,
+.fu-btn[aria-selected="true"] {
+  background: var(--fu-secondary);
+}
+.fu-timeline {
+  border-inline-start: 2px solid var(--fu-border);
+  padding-inline-start: 18px;
+}
+.fu-timeline li {
+  padding-block: 8px;
+}
+.fu-timeline li::marker {
+  color: var(--fu-primary);
+  content: "●  ";
+}
+.fu-dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--fu-gap);
+}
+.fu-dl dt {
+  color: var(--fu-muted);
+}
+.fu-dl dd {
+  margin: 0;
+  text-align: end;
+}
+.fu-meter {
+  width: 100%;
+  accent-color: var(--fu-primary);
+}
+.fu-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--fu-radius);
+}
+.fu-chart {
+  display: block;
+  overflow: visible;
+  width: 100%;
+  color: var(--fu-primary);
+}
+.fu-calendar {
+  width: min(100%, 21rem);
+  font-size: var(--fu-sm);
+}
+.fu-calendar .rdp-months {
+  position: relative;
+}
+.fu-calendar .rdp-month_caption {
+  display: flex;
+  align-items: center;
+  height: 44px;
+  font-weight: 600;
+}
+.fu-calendar table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  text-align: center;
+}
+.fu-calendar .rdp-nav {
+  position: absolute;
+  inset-inline-end: 0;
+  display: flex;
+}
+.fu-calendar button {
+  border: 0;
+  background: none;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 44px;
+  font-size: inherit;
+  border-radius: var(--fu-radius);
+}
+.fu-calendar nav button {
+  width: 44px;
+}
+.fu-calendar svg {
+  fill: currentColor;
+  width: 16px;
+}
+.fu-calendar button:hover,
+.fu-calendar .rdp-range_middle {
+  background: var(--fu-secondary);
+}
+.fu-calendar .rdp-selected button {
+  background: var(--fu-primary);
+  color: var(--fu-on-primary);
+}
+.fu-calendar th {
+  font-size: var(--fu-xs);
+  color: var(--fu-muted);
+  font-weight: 500;
+  height: 32px;
+}
+.fu-calendar .rdp-today {
+  color: var(--fu-primary);
+  font-weight: 700;
+}

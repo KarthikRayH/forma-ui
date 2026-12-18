@@ -112,18 +112,18 @@
 - [x] AvatarGroup
 - [x] Icon
 - [x] Tag
-- [ ] Table
-- [ ] DataGrid
-- [ ] VirtualList
-- [ ] TreeView
-- [ ] Timeline
-- [ ] Stat
-- [ ] Meter
-- [ ] Calendar
-- [ ] Carousel
-- [ ] Image
-- [ ] DescriptionList
-- [ ] Chart
+- [x] Table
+- [x] DataGrid
+- [x] VirtualList
+- [x] TreeView
+- [x] Timeline
+- [x] Stat
+- [x] Meter
+- [x] Calendar
+- [x] Carousel
+- [x] Image
+- [x] DescriptionList
+- [x] Chart
 
 ## Navigation
 
@@ -134,7 +134,7 @@
 - [ ] NavigationMenu
 - [ ] Tabs
 - [ ] Breadcrumbs
-- [ ] Pagination
+- [x] Pagination
 - [ ] Stepper
 - [x] SkipLink
 - [x] BottomNav
