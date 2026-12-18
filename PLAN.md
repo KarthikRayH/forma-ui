@@ -43,7 +43,7 @@
 - [x] IconButton
 - [x] ToggleButton
 - [x] ToggleGroup
-- [ ] SplitButton
+- [x] SplitButton
 - [x] FAB
 - [x] CopyButton
 
@@ -81,30 +81,30 @@
 
 ## Feedback
 
-- [ ] Alert
-- [ ] Toast
-- [ ] Banner
+- [x] Alert
+- [x] Toast
+- [x] Banner
 - [x] Spinner
-- [ ] Progress
-- [ ] CircularProgress
+- [x] Progress
+- [x] CircularProgress
 - [x] Skeleton
 - [x] Badge
-- [ ] Indicator
+- [x] Indicator
 - [x] EmptyState
-- [ ] Result
+- [x] Result
 
 ## Overlays
 
-- [ ] Dialog
-- [ ] AlertDialog
-- [ ] Drawer
-- [ ] Popover
-- [ ] Tooltip
-- [ ] HoverCard
-- [ ] DropdownMenu
-- [ ] ContextMenu
-- [ ] CommandPalette
-- [ ] Lightbox
+- [x] Dialog
+- [x] AlertDialog
+- [x] Drawer
+- [x] Popover
+- [x] Tooltip
+- [x] HoverCard
+- [x] DropdownMenu
+- [x] ContextMenu
+- [x] CommandPalette
+- [x] Lightbox
 
 ## Data display
 
@@ -142,8 +142,8 @@
 ## Utilities
 
 - [x] VisuallyHidden
-- [ ] Portal
-- [ ] FocusTrap
+- [x] Portal
+- [x] FocusTrap
 - [ ] Transition
 - [ ] ErrorBoundary
 - [ ] InfiniteScroll
